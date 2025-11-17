@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Offside Rule",
+    "text": "A player is in an offside position if any part of the head, body, or feet is nearer to the opponents’ goal line than both the ball and the second-last defender at the moment the ball is played to them. A player is only penalized for offside if they become involved in active play (interfering with play, interfering with an opponent, or gaining an advantage)."
+  },
+  {
+    "title": "Foul Definition",
+    "text": "A foul is an unfair act committed by a player and is penalized by a free kick or penalty kick depending on where it occurs. Examples include tripping, pushing, striking, holding, or deliberately handling the ball (except the goalkeeper within their penalty area)."
+  },
+  {
+    "title": "Yellow Card",
+    "text": "A yellow card is a caution shown to a player for unsporting behavior, dissent, persistent infringement, delaying the restart of play, entering or leaving the field of play without permission, or failing to respect required distance at restarts."
+  },
+  {
+    "title": "Red Card",
+    "text": "A red card results in a player being sent off for serious foul play, violent conduct, spitting, denying an obvious goal-scoring opportunity by a deliberate handball (or a professional foul), or for using offensive/insulting/abusive language. A player who receives a red card is dismissed and cannot be replaced."
+  },
+  {
+    "title": "Corner Kick",
+    "text": "A corner kick is awarded when the ball crosses the goal line after last touching a defending player and a goal has not been scored. The kick is taken from the corner arc nearest to where the ball went out."
+  },
+  {
+    "title": "Free Kick Types",
+    "text": "A direct free kick allows a player to shoot directly at goal and score without the ball touching another player. An indirect free kick requires the ball to touch another player before a goal can be scored."
+  },
+  {
+    "title": "Penalty Kick",
+    "text": "A penalty kick is awarded when a direct free kick offense is committed by a player inside their own penalty area. The kick is taken from the penalty spot with only the goalkeeper defending."
+  },
+  {
+    "title": "Throw-In",
+    "text": "A throw-in is awarded when the whole of the ball crosses the touchline. The throw must be taken with both hands from behind the head while the thrower has part of each foot on the touchline or on the ground outside the touchline."
+  },
+  {
+    "title": "Goal Kick",
+    "text": "A goal kick is awarded when the attacking team last touches the ball before it crosses the goal line. The kick is taken from inside the goal area by the defending team."
+  },
+  {
+    "title": "VAR",
+    "text": "Video Assistant Referee (VAR) assists the on-field referee with decisions relating to goals, penalties, direct red cards, and mistaken identity in awarding cards. VAR intervenes only for clear and obvious errors or serious missed incidents."
+  },
+  {
+    "title": "Match Duration",
+    "text": "A standard football match lasts 90 minutes, divided into two halves of 45 minutes each, plus stoppage/injury time as determined by the referee. Extra time and penalties may apply in knockout matches."
+  },
+  {
+    "title": "Substitutions",
+    "text": "Teams are allowed a specified number of substitutions (often 3 to 5 depending on competition rules). A substituted player may not return to the match unless competition rules permit."
+  },
+  {
+    "title": "Formation 4-3-3",
+    "text": "The 4-3-3 formation uses four defenders, three midfielders, and three attackers. It provides width and attacking flexibility, often with wide forwards and a central striker."
+  },
+  {
+    "title": "Formation 4-4-2",
+    "text": "The 4-4-2 formation has four defenders, four midfielders and two strikers. It's a balanced system that provides good defensive and attacking structure."
+  },
+  {
+    "title": "Goalkeeper",
+    "text": "The goalkeeper's primary role is to prevent the ball from entering the goal. The goalkeeper is the only player allowed to handle the ball within the penalty area."
+  },
+  {
+    "title": "Midfielder",
+    "text": "Midfielders link the defense and attack, often controlling the tempo of play, distributing passes, and supporting both defensive and attacking phases."
+  },
+  {
+    "title": "Striker",
+    "text": "A striker's main role is to score goals and convert chances inside the penalty area. Strikers typically stay forward and aim to exploit scoring opportunities."
+  },
+  {
+    "title": "Handball",
+    "text": "A handball offence occurs when a player deliberately handles the ball with their hand or arm. Accidental handball that does not lead to a clear advantage is often not penalized."
+  }
+]
